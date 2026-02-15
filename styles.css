@@ -1,0 +1,51 @@
+body {
+    margin: 20px;
+    font-family: Georgia, 'Times New Roman', Times, serif
+}
+
+.avatar {
+    width: 150px;
+}
+
+.card {
+  animation-name: myAnimation;
+  animation-duration: 4s;
+    width: 400px;
+    /* 
+    Challenge:
+    Replace the two margin properties with a 
+    single margin shorthand.
+    */
+    margin: 0 auto; 
+    padding: 20px;
+    display: flex;
+    justify-content: space-around;
+    text-align: center;
+    text-shadow: 1px 1px red;
+    color: #2b2839;
+    border-radius: 50px;
+    border-bottom: 6px solid #d8cefe;
+}
+
+.border-blue {
+    border: 1px dotted blue;
+}
+
+@keyframes myAnimation {
+  from {background-color: black;}
+  to {background-color: white;}
+}
+
+.zoom:hover {
+  -ms-transform: scale(1.5); /* IE 9 */
+  -webkit-transform: scale(1.5); /* Safari 3-8 */
+  transform: scale(1.5); 
+}
+
+.zoom {
+  padding: 50px;
+  background-color: white;
+  transition: transform .2s;
+
+  margin: 0 auto;
+}
